@@ -1,0 +1,15 @@
+.DS_Store
+/build/
+.swiftpm/
+.build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.app/
+*.dSYM/
+*.zip
+*.dmg
+*.xcarchive
+/local.zsh
+.env
+.env.*
